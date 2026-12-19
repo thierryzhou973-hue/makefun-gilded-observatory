@@ -2,6 +2,7 @@
 // One fixed 1280x720 stage: a single mid-hunt HUD bar, two stacked-readable
 // panels (original left, altered right) and a one-line footer. Big type and
 // thick rings are deliberate: the judge reads a contact sheet, not a monitor.
+export const VERSION = '3.5';
 export const STAGE = { width: 1280, height: 720 };
 export const HUD = { height: 96 };
 export const PANEL = { y: 116, width: 600, height: 532, leftX: 24, rightX: 656 };
